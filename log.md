@@ -676,3 +676,8 @@
 
 - 新建 `概念/方向导数与梯度`：场的两份拷贝 $df\in T^*_pM$ 与 $\nabla f=g^{-1}(df)\in T_pM$；坐标式 $df=\partial_i f dx^i$、$\nabla f=g^{ij}\partial_jf\partial_i$、正交坐标物理分量 $(1/h_i)\partial_if$；柱坐标 $1/r$ 的差别完全来自 $g_{\theta\theta}=r^2$；运算—对象配对表（路径积分／点乘／方向导数／梯度，谁需要度规）；点电荷 $\varphi$ 与 $\mathbf E=-d\varphi$ 作为唯一物理例题（不用度规）；度规退化处 $\nabla f$ 无定义而 $df$ 照旧。
 - 同步：`学习路径` 与 `_索引.md` 增链接，主线补「$df$ 与 $\nabla f$」一级。
+
+## [2026-11-26] fix | 电动力学：梯度页两处收紧（柱坐标因子来源、退化度规）
+
+- `概念/方向导数与梯度`：$1/r$ 不再说成「完全来自 $g_{\theta\theta}$」，改为 $r^{-2}$（升指标）$\times\,r$（$\partial_\theta=r\mathbf e_\theta$ 归一化）之积；补「正交归一分量下 $df$ 与 $\nabla f$ 数值相同，差别只在指标位置与混比坐标/物理分量」。
+- 退化度规一栏改为精确版：$df(\xi)\neq0$（$\xi\in\mathrm{rad}\,g$）则无解；有解则 $V+\xi$ 仍是解，故无唯一梯度。依据 qoder-kimi 独立复核。
