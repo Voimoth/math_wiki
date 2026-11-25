@@ -671,3 +671,8 @@
 
 - `概念/缩并与典范配对`：2-形式取值的正确读法改为 $\omega_{\mathbf B}(u,v)=\mathbf B\cdot(u\times v)$（$\mathbf B$ 加权的有向投影面积，非几何面积，仅 $\mathbf B=n$ 时等于几何面积）；「矢量需要度规」改为「矢量不需要度规，升/降指标 $E^\sharp=g^{-1}E$ 才需要」；新增参数化尺度因子陷阱 $\omega(r_s,r_t)=\mathbf B\cdot(r_s\times r_t)\neq\mathbf B\cdot n$。
 - 依据：qoder-kimi 独立核算（逐项拉回 $r^*(dy\wedge dz)=N_x ds\wedge dt$，并指出双重求和下 $1/2$ 恰好抵消）。
+
+## [2026-11-26] add | 电动力学概念页：方向导数与梯度（第 1 站，数学层）
+
+- 新建 `概念/方向导数与梯度`：场的两份拷贝 $df\in T^*_pM$ 与 $\nabla f=g^{-1}(df)\in T_pM$；坐标式 $df=\partial_i f dx^i$、$\nabla f=g^{ij}\partial_jf\partial_i$、正交坐标物理分量 $(1/h_i)\partial_if$；柱坐标 $1/r$ 的差别完全来自 $g_{\theta\theta}=r^2$；运算—对象配对表（路径积分／点乘／方向导数／梯度，谁需要度规）；点电荷 $\varphi$ 与 $\mathbf E=-d\varphi$ 作为唯一物理例题（不用度规）；度规退化处 $\nabla f$ 无定义而 $df$ 照旧。
+- 同步：`学习路径` 与 `_索引.md` 增链接，主线补「$df$ 与 $\nabla f$」一级。
