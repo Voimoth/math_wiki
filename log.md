@@ -705,3 +705,7 @@
 
 - 新建 `概念/散度与旋度的形式化`：$\star$ 的八项对照表与「换成垂直方向」读法；$\nabla f\leftrightarrow df$、$\nabla\times F\leftrightarrow\star dF$、$\nabla\cdot F\leftrightarrow\star d\star F$ 三条逐项推导；$dF$ 分量的几何读法（绕面元边界的环流密度）；$\nabla\times\nabla f=0$ 只用 $d^2=0$、$\nabla\cdot\nabla\times F=0$ 还需 $\star\star=1$；正交坐标散度公式由 $h_i$ 算出而非背；三条陷阱（定向、四维 Minkowski 中 $\star\star=-1$ 于 2-形式、$\star d\star$ 与 $\star d$ 次数不同）。
 - 同步 `学习路径`（主线加 $d$ 与 $\star$ 一级）与 `_索引.md`。
+
+## [2026-11-26] fix | 电动力学：补 $\star\star$ 的一般符号公式
+
+- `概念/散度与旋度的形式化` 陷阱 2 补 $\star\star=(-1)^{k(n-k)+s}$（$s$ 为号差中负号个数）：三维欧氏 $s=0$ 全 $+1$；四维 $(+,-,-,-)$ 的 $s=3$ 在 $k=2$ 得 $-1$。依据 qoder-kimi 复核（$dF$、$\star dF$、$dG$ 逐项符号与三维/四维双重 Hodge 全部一致）。
