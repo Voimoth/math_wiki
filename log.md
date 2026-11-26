@@ -700,3 +700,8 @@
 
 - `概念/余切矢` 增两例：温度场 $T=x^2+3xy$ 在 $(1,1)$ 沿 $\partial_x+2\partial_y$ 得变化率 $11$（双路验算）；$\flat(v)$ 与「系数对调写出来的余切矢」不是同一个，唯一定义必须由 $g$ 指定。
 - `概念/方向导数与梯度` 增三例：同一 $df=dx+2dy$ 在 $\mathrm{diag}(1,1)$ 与 $\mathrm{diag}(4,1)$ 下给出不同梯度（逐项验配对）；Minkowski $g=dt^2-dx^2$、$df=dt+dx$ 给出零长的非零梯度；球面 $f=\theta$ 的 $|\nabla f|=1$、$f=\varphi$ 的 $|\nabla f|=1/\sin\theta$ 与纬度圈长 $2\pi\sin\theta$。
+
+## [2026-11-26] add | 电动力学概念页：散度与旋度的形式化（第 2 站，数学层）
+
+- 新建 `概念/散度与旋度的形式化`：$\star$ 的八项对照表与「换成垂直方向」读法；$\nabla f\leftrightarrow df$、$\nabla\times F\leftrightarrow\star dF$、$\nabla\cdot F\leftrightarrow\star d\star F$ 三条逐项推导；$dF$ 分量的几何读法（绕面元边界的环流密度）；$\nabla\times\nabla f=0$ 只用 $d^2=0$、$\nabla\cdot\nabla\times F=0$ 还需 $\star\star=1$；正交坐标散度公式由 $h_i$ 算出而非背；三条陷阱（定向、四维 Minkowski 中 $\star\star=-1$ 于 2-形式、$\star d\star$ 与 $\star d$ 次数不同）。
+- 同步 `学习路径`（主线加 $d$ 与 $\star$ 一级）与 `_索引.md`。
