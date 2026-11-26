@@ -709,3 +709,8 @@
 ## [2026-11-26] fix | 电动力学：补 $\star\star$ 的一般符号公式
 
 - `概念/散度与旋度的形式化` 陷阱 2 补 $\star\star=(-1)^{k(n-k)+s}$（$s$ 为号差中负号个数）：三维欧氏 $s=0$ 全 $+1$；四维 $(+,-,-,-)$ 的 $s=3$ 在 $k=2$ 得 $-1$。依据 qoder-kimi 复核（$dF$、$\star dF$、$dG$ 逐项符号与三维/四维双重 Hodge 全部一致）。
+
+## [2026-11-26] add | 电动力学概念页：Hodge 星号（一次性讲全）
+
+- 新建 `概念/Hodge星号`：定义需要维数/度规/定向三样；定义式 $\omega\wedge\star\eta=\langle\omega,\eta\rangle_g\mathrm{vol}_g$ 与唯一性；正交标架算法 $\star\theta^I=\varepsilon(\prod_{a\in I}s_a)\theta^J$（强调 $I$ 递增与洛伦兹负号）；三维欧氏八项表；四维 $(+,-,-,-)$ 六个 2-形式逐项表（含 $\star(dz\wedge dx)=+dt\wedge dy$ 这个非递增顺序的坑）；$\star\star=(-1)^{k(n-k)+s}$ 与四维 $k=2$ 的 $-1$ 验证；四条陷阱与「为什么造它」。
+- 同步 `学习路径` 与 `_索引.md`。
