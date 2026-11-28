@@ -714,3 +714,9 @@
 
 - 新建 `概念/Hodge星号`：定义需要维数/度规/定向三样；定义式 $\omega\wedge\star\eta=\langle\omega,\eta\rangle_g\mathrm{vol}_g$ 与唯一性；正交标架算法 $\star\theta^I=\varepsilon(\prod_{a\in I}s_a)\theta^J$（强调 $I$ 递增与洛伦兹负号）；三维欧氏八项表；四维 $(+,-,-,-)$ 六个 2-形式逐项表（含 $\star(dz\wedge dx)=+dt\wedge dy$ 这个非递增顺序的坑）；$\star\star=(-1)^{k(n-k)+s}$ 与四维 $k=2$ 的 $-1$ 验证；四条陷阱与「为什么造它」。
 - 同步 `学习路径` 与 `_索引.md`。
+
+## [2026-11-26] add | 电动力学概念页：Maxwell 方程组的形式写法（正文由 qoder-kimi 起草）
+
+- 新建 `概念/Maxwell方程组的形式写法`：$F=E_idx^i\wedge dt+B$ 的四维摆法、$dF$ 四个分量（$\nabla\cdot\mathbf B=0$ 与 Faraday 三式）、电流 3-形式 $J=\star j$ 的符号、$\star F$ 与 $d\star F$ 逐项、与 $\mu_0J$ 比较得 $\nabla\cdot\mathbf E=\rho/\varepsilon_0$ 与 $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial_t\mathbf E$、源为什么必须是 3-形式。
+- 记号更正：源方程写 $d\star F=\mu_0J$（$J$ 为 3-形式）；若写 $\mu_0\star J$ 则 $J$ 须指 1-形式 $j$。
+- 同步 `学习路径` 与 `_索引.md`。
