@@ -19,6 +19,8 @@ sources: 肖建元《电动力学》讲义（预备知识：微分几何简介�
 2. **度规** $g$（给出形式之间的内积 $\langle\cdot,\cdot\rangle_g$，以及体积形式 $\mathrm{vol}_g$ 的长度归一化）；
 3. **定向**（决定 $\mathrm{vol}_g$ 的正负号）。
 
+$\mathrm{vol}_g$ 不是任取的 $n$-形式：可定向流形上非零 $n$-形式处处存在，但**无度规时没有典范选择**，任意两个只差一个处处非零的函数因子；度规按「对任一正向正交标架 $\mathrm{vol}_g(e_1,\dots,e_n)=+1$」把它钉死，于是 $\mathrm{vol}_g=\theta^1\wedge\cdots\wedge\theta^n=\sqrt{|\det g|}\,dx^1\wedge\cdots\wedge dx^n$。乘上一个函数 $f$ 仍是 $n$-形式（$f\mathrm{vol}_g$ 是带权体积，例如电荷密度写 $\rho\,\mathrm{vol}_3$），但那已不是度规体积形式，用它会改变 $\star$。
+
 因此 $\star$ 对**任意** $n$ 维定向（伪）黎曼流形都有定义，三维只是 $n=3$ 那一档。$n$ 维里它总满足 $\star:\Omega^k\to\Omega^{n-k}$，所以次数跑到「另一头」；三维里 $1\leftrightarrow2$ 的互换是 $n=3$ 的巧合。
 
 ## 2. 定义（一行，唯一性由非退化给出）

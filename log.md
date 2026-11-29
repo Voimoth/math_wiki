@@ -726,3 +726,7 @@
 - 重写 `概念/散度与旋度的形式化`：从 $\star$ 的定义式与唯一性起，正交余标架算法（含洛伦兹号差 $\prod s_a$ 的两个例）、$\star\star=(-1)^{k(n-k)+s}$、三维八项表、$dF$ 与 $\star dF$、$dG$ 与 $\nabla\cdot=\star d\star$、两条恒等式、球坐标散度逐项导出。
 - 重写 `概念/Maxwell方程组的形式写法`：$F$ 六分量、$dF$ 四分量、$J=\star j$、四维六项表、$d\star F$ 四分量与 $\mu_0J$ 比较、几何单位 $c=1$ 与 SI 的差别。
 - 记号：$\operatorname{Id}$ 按约定改为 $\mathrm{Id}$。
+
+## [2026-11-26] add | 电动力学：Hodge 星号页说明 vol 不是任取的 n-形式
+
+- `概念/Hodge星号` §1 补：可定向流形上非零 $n$-形式处处存在但无度规时只定到正函数倍；度规按 $\mathrm{vol}_g(e_1,\dots,e_n)=+1$ 钉死，故 $\mathrm{vol}_g=\theta^1\wedge\cdots\wedge\theta^n=\sqrt{|\det g|}dx^1\wedge\cdots\wedge dx^n$；$f\mathrm{vol}_g$（如 $\rho\,\mathrm{vol}_3$）是带权体积，不是度规体积。
