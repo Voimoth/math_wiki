@@ -720,3 +720,9 @@
 - 新建 `概念/Maxwell方程组的形式写法`：$F=E_idx^i\wedge dt+B$ 的四维摆法、$dF$ 四个分量（$\nabla\cdot\mathbf B=0$ 与 Faraday 三式）、电流 3-形式 $J=\star j$ 的符号、$\star F$ 与 $d\star F$ 逐项、与 $\mu_0J$ 比较得 $\nabla\cdot\mathbf E=\rho/\varepsilon_0$ 与 $\nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\varepsilon_0\partial_t\mathbf E$、源为什么必须是 3-形式。
 - 记号更正：源方程写 $d\star F=\mu_0J$（$J$ 为 3-形式）；若写 $\mu_0\star J$ 则 $J$ 须指 1-形式 $j$。
 - 同步 `学习路径` 与 `_索引.md`。
+
+## [2026-11-26] fix | 电动力学：第二、三站正文重写（qoder-kimi 起草）
+
+- 重写 `概念/散度与旋度的形式化`：从 $\star$ 的定义式与唯一性起，正交余标架算法（含洛伦兹号差 $\prod s_a$ 的两个例）、$\star\star=(-1)^{k(n-k)+s}$、三维八项表、$dF$ 与 $\star dF$、$dG$ 与 $\nabla\cdot=\star d\star$、两条恒等式、球坐标散度逐项导出。
+- 重写 `概念/Maxwell方程组的形式写法`：$F$ 六分量、$dF$ 四分量、$J=\star j$、四维六项表、$d\star F$ 四分量与 $\mu_0J$ 比较、几何单位 $c=1$ 与 SI 的差别。
+- 记号：$\operatorname{Id}$ 按约定改为 $\mathrm{Id}$。
