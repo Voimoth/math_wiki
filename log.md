@@ -736,3 +736,8 @@
 ## [2026-11-26] add | 电动力学：Hodge 星号页说明 vol 不是任取的 n-形式
 
 - `概念/Hodge星号` §1 补：可定向流形上非零 $n$-形式处处存在但无度规时只定到正函数倍；度规按 $\mathrm{vol}_g(e_1,\dots,e_n)=+1$ 钉死，故 $\mathrm{vol}_g=\theta^1\wedge\cdots\wedge\theta^n=\sqrt{|\det g|}dx^1\wedge\cdots\wedge dx^n$；$f\mathrm{vol}_g$（如 $\rho\,\mathrm{vol}_3$）是带权体积，不是度规体积。
+
+## [2026-11-26] add | 电动力学概念页：电场（从零起步版）
+
+- 新建 `概念/电场`：先给矢量/内积/模/正交/标架/坐标/电荷/点电荷/力的定义，再写库仑定律、$\mathbf E:=\mathbf F/q$ 及其前提（商与检验电荷无关）、叠加、方向导数/梯度/$1$-形式/曲线积分的定义，最后点电荷例得 $\mathbf E=-d\varphi$ 与闭曲线环流为零。
+- 同步 `学习路径` 与 `_索引.md`。
