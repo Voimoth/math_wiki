@@ -741,3 +741,13 @@
 
 - 新建 `概念/电场`：先给矢量/内积/模/正交/标架/坐标/电荷/点电荷/力的定义，再写库仑定律、$\mathbf E:=\mathbf F/q$ 及其前提（商与检验电荷无关）、叠加、方向导数/梯度/$1$-形式/曲线积分的定义，最后点电荷例得 $\mathbf E=-d\varphi$ 与闭曲线环流为零。
 - 同步 `学习路径` 与 `_索引.md`。
+
+## [2026-12-07] notes | 电动力学：第 10–13 讲转写并入，交付第五周作业解答
+
+- 讲义归档：`书籍/物理/05-电动力学/讲义/` 新增四份 `电动力学-第10讲-等离子体与德拜屏蔽`、`第11讲-电磁势、规范变换与推迟势`、`第12讲-电偶极与磁偶极辐射`、`第13讲-天线、基尔霍夫衍射`（原 `~/下载/CED_10–13.pptx`）。第 10、11 讲页脚日期是上一年版本（2025-12-02/12-04），本年实际上课日期未记录，故文件名不带日期。
+- 新建 `电动力学/笔记/10-等离子体与德拜屏蔽`：第四态与三个特点、动理学方程组（含 $\nabla\cdot\mathbf E$ 与 Gauss 定律自洽性的回答）、Poisson–Boltzmann 线性化与 $\lambda_D$、一维与点电荷解、流体描述与冷等离子体线性化、$(\omega_p^2-\omega^2)\mathbf E_1=c^2\mathbf k\times(\mathbf k\times\mathbf E_1)$ 与两个模式（Langmuir $\omega=\omega_p$、横波 $\omega^2=\omega_p^2+k^2c^2$、$n=\sqrt{1-\omega_p^2/\omega^2}$）。
+- 新建 `笔记/11-电磁势、规范变换与推迟势`：$\mathbf E=-\nabla\phi-\partial_t\mathbf A$、势的耦合方程、规范变换 $\mathbf A\to\mathbf A+\nabla\psi$、Coulomb 与 Lorenz 两规范的对比（含讲义两个「消除几个自由度」问题的答案）、d'Alembert 方程、一维与球面行波解、点源奇性 + 因果律 → 推迟势、由电荷守恒验证 Lorenz 规范。
+- 新建 `笔记/12-电偶极磁偶极与电四极辐射`：三个特征尺度与三个区域、$e^{ikr}$ 振幅/相位的分别处理、$\mathbf A_1\propto\dot{\mathbf p}$ 的场与 $P=\frac{1}{4\pi\varepsilon_0}\frac{|\ddot{\mathbf p}|^2}{3c^3}$、短天线 $R_r\approx197(l/\lambda)^2\,\Omega$、$\mathbf A_2$ 拆成 $\mathbf n\cdot\overset{\leftrightarrow}{D}$ 与 $\mathbf n\times\mathbf m$、磁偶极 $R_r\approx3.07\times10^5(a/\lambda)^4\,\Omega$、$R_{rM}/R_{rE}\approx1600(a/\lambda)^2$、平面电四极例。
+- 新建 `笔记/13-天线与电磁波的衍射`：$l\sim\lambda$ 时不能展开且电流与场耦合（Hallén 积分方程）、半波天线 $R_r=73\,\Omega$、任意电流源的 $\mathbf A_{1E}+\mathbf A_{2E}+\mathbf A_{2B}$ 展开、Kirchhoff 公式的格林函数推导与 Huygens 读法、小孔衍射的倾斜因子、矩形孔 sinc 与圆环孔 $bJ_1(kb\theta)-aJ_1(ka\theta)$。
+- 同步 `笔记/00-总览`（加四讲入口，注明 4–9 讲缺口与页脚日期问题）与 `_索引.md`（加四行、更新待补）。
+- 交付 `~/下载/电动力学第五周作业-解答.pdf`（7 页，含原题与完整推导）：4.7 三种频率下的海水透入深度（71 m / 0.50 m / 16 mm，并指出取 $\varepsilon_r\approx80$ 时 1 GHz 的良导体近似失效、$\delta\simeq4.8$ cm）；4.8 $\bm\alpha$ 只有 $z$ 分量的理由、$\beta_z/\alpha_z$ 表达式、金属极限 $\beta_z\simeq\alpha_z\simeq1/\delta$ 与 $v\approx\omega\delta$；4.9 半无限封闭管的驻波模、$\nabla\cdot\mathbf E=0$ 约束与三种频率情形；4.11 $\Hx$ 的方程与 $\partial H_z/\partial n=0$ 边界条件；4.12 TM$_{m0}$/TM$_{0n}$ 不存在；4.14 平行板的 TEM/TE$_n$/TM$_n$ 与 $\omega_c=n\pi c/b$；思考题给出球腔的两族条件 $j_l(kR)=0$（磁型）与 $\frac{d}{dx}[xj_l(x)]|_{x=kR}=0$（电型）、零点 $2.7437/3.8702/4.4934\,(c/R)$ 与 $(2l+1)$ 重简并。
