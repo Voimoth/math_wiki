@@ -751,3 +751,16 @@
 - 新建 `笔记/13-天线与电磁波的衍射`：$l\sim\lambda$ 时不能展开且电流与场耦合（Hallén 积分方程）、半波天线 $R_r=73\,\Omega$、任意电流源的 $\mathbf A_{1E}+\mathbf A_{2E}+\mathbf A_{2B}$ 展开、Kirchhoff 公式的格林函数推导与 Huygens 读法、小孔衍射的倾斜因子、矩形孔 sinc 与圆环孔 $bJ_1(kb\theta)-aJ_1(ka\theta)$。
 - 同步 `笔记/00-总览`（加四讲入口，注明 4–9 讲缺口与页脚日期问题）与 `_索引.md`（加四行、更新待补）。
 - 交付 `~/下载/电动力学第五周作业-解答.pdf`（7 页，含原题与完整推导）：4.7 三种频率下的海水透入深度（71 m / 0.50 m / 16 mm，并指出取 $\varepsilon_r\approx80$ 时 1 GHz 的良导体近似失效、$\delta\simeq4.8$ cm）；4.8 $\bm\alpha$ 只有 $z$ 分量的理由、$\beta_z/\alpha_z$ 表达式、金属极限 $\beta_z\simeq\alpha_z\simeq1/\delta$ 与 $v\approx\omega\delta$；4.9 半无限封闭管的驻波模、$\nabla\cdot\mathbf E=0$ 约束与三种频率情形；4.11 $\Hx$ 的方程与 $\partial H_z/\partial n=0$ 边界条件；4.12 TM$_{m0}$/TM$_{0n}$ 不存在；4.14 平行板的 TEM/TE$_n$/TM$_n$ 与 $\omega_c=n\pi c/b$；思考题给出球腔的两族条件 $j_l(kR)=0$（磁型）与 $\frac{d}{dx}[xj_l(x)]|_{x=kR}=0$（电型）、零点 $2.7437/3.8702/4.4934\,(c/R)$ 与 $(2l+1)$ 重简并。
+
+## [2026-12-07] add | 电动力学：位移电流概念页（从头重讲的第 3 站）
+
+- 新建 `概念/位移电流`：安培式取散度得 $\nabla\cdot\mathbf J=0$ 与连续性方程 $\partial_t\rho+\nabla\cdot\mathbf J=0$ 只在稳恒时相容，故缺项在安培式；设补项 $\mathbf K$ 后由 $\nabla\cdot\mathbf K=\mu_0\partial_t\rho=\mu_0\varepsilon_0\partial_t(\nabla\cdot\mathbf E)$ 定出 $\mathbf K=\mu_0\varepsilon_0\partial_t\mathbf E$，含量纲自检（$\varepsilon_0\partial_t\mathbf E$ 与 $\mathbf J$ 同量纲，$\mathbf K$ 与 $\mu_0\mathbf J$ 同量纲）。
+- 记下常被教材略过的一步：散度相容只定住 $\nabla\cdot\mathbf K$，通解带任意无散场 $\mathbf F$，取 $\mathbf F=0$ 是额外物理假设；并区分局域式 $\nabla\times\mathbf E=-\partial_t\mathbf B$ 与运动回路总式 $\oint_{C(t)}(\mathbf E+\mathbf u\times\mathbf B)\cdot d\mathbf l=-d\Phi/dt$。
+- 同步 `概念/学习路径`（加条目、bump `updated`）与 `共享/辅导进度.md`（记下 2026-12-07 起的重讲顺序与下一站：真空波动方程与 $c=1/\sqrt{\mu_0\varepsilon_0}$）。
+
+## [2026-12-09] add | 分析I：无理数概念页（$\sqrt2$ 无理性）
+
+- 新建 `分析I/概念/无理数`：史实上命题的原始形态是不可公度而非「非有理数」；严格形式为不存在 $x\in\mathbb{Q}$ 使 $x^2=2$，并给出 $\sqrt2$ 由确界原理存在的定义。主证用反证 + 互素，唯一非平凡处是引理 $2\mid n^2\Rightarrow2\mid n$（逆否走奇偶），逐步标出互素与前者的位置。
+- 并列四条入手点与强弱比较：唯一分解的 $v_2$ 赋值（不需互素、直接推广到非完全平方的 $\sqrt n$）、有理根定理、无限递降（不需 $\gcd$）、连分数；指出四条共用同一结构事实（$2$ 在 $\mathbb{Z}$ 中不可约），整个论证不涉及序公理。
+- 陷阱：十进制不循环推出无理是循环论证（依赖 [[Archimedean性质]]）；$4\mid n^2\Rightarrow4\mid n$ 为假，故 $\sqrt4$ 有理。
+- 同步 `分析I/_索引.md`（概念 105→106、加条目、bump `updated`）与 `共享/辅导进度.md`。
