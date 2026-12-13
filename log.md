@@ -771,3 +771,18 @@
 - 判据部分：$G$ 有限非平凡时 $G$ 单 $\iff$ 所有非平凡不可约复表示忠实；说明它对 $\mathfrak{A}_n$ 无杠杆（要求逐行核平凡 $\iff$ 已知正规子群只有 $1,\mathfrak{A}_n$），并指出 $\mathfrak{A}_5$ 的「表示证明」实为类大小算术、特征标只在反方向（已知单 $\Rightarrow$ 非平凡不可约全忠实）有用。
 - Iwasawa 引理（一般结论是 $G/K$ 单，$K=1$ 才得 $G$ 单）与 $\mathrm{PSL}_n$ 那页同骨架；$\mathfrak{A}_n$ 的逐 $n$ 数据表：$n=5$ 自然作用（$H=\mathfrak{A}_4$，$A=V_4$）、$n=6$ 用 2-子集（$H\cong\mathfrak{S}_4$，$A=B^c$ 上的 $V_4$）、$n\geqslant7$ 用 3-子集（$H\cong\mathfrak{S}_3\times\mathfrak{S}_{n-3}$，$A=\langle(123)\rangle$）；记下两处前提：$n=6$ 的 3-子集作用被互补配对破坏本原性、$n\geqslant7$ 的 2-子集作用里 $\mathfrak{S}_{n-2}$ 无非平凡交换正规子群。
 - 同步 `概念/群论学习路径`（§3 汇合、§8 清单加条目、bump `updated`）、`概念/A5单性与60阶群`（相关加一条、bump `updated`）与 `共享/辅导进度.md`。
+
+## [2026-12-07] add | 电动力学：镜像法与唯一性定理概念页
+
+- 新建 `概念/镜像法与唯一性定理`：Dirichlet 唯一性定理（Green 第一恒等式的形式来路 $\omega=\varphi\star d\varphi$、$d\omega=(|\nabla\varphi|^2+\varphi\Delta\varphi)\mathrm{vol}$；正则性条件与最大值原理替代路线；Neumann 只到常数并需通量相容条件）、唯一性允许「猜」、接地板上方点电荷的镜像解与远处衰减条件、$\sigma=\varepsilon_0E_n$ 的扁盒来历、$\sigma=-qd/(2\pi R^3)$ 与总电荷 $-q$ 的 Gauss 自检，以及四个易错点（法向方向、取 $z=0^+$、两条贡献同向、换元下限 $d^2$）。
+- 同步 `概念/学习路径`（加条目）与 `共享/辅导进度.md`（本轮已讲到的内容与下一站：静电能与自能）。
+
+## [2026-12-07] add | 电动力学：分离变量概念页
+
+- 新建 `概念/分离变量`：二维直角坐标的 $X''/X=-Y''/Y=k$ 与「取哪一支由边界定」；矩形 $0<x<a$、$0<y<b$ 的标准例（$b_n=\frac{2V_0}{n\pi}(1-\cos n\pi)$、$Y_n=2A_n\sinh(\lambda_ny)$、最终 $\sum_{n\ \text{odd}}\frac{4V_0}{n\pi}\frac{\sinh(\lambda_ny)}{\sinh(\lambda_nb)}\sin(\lambda_nx)$）；角点数据跳跃导致级数在角点不收敛；自查用 $(a/2,b)$ 处的 Leibniz 级数；三个易错（$Y$ 的第二解不是常数、$1-\cos n\pi$ 符号、少乘奇 $n$ 处的 2）。
+- 同步 `概念/学习路径` 与 `共享/辅导进度.md`（下一站改为电介质）。
+
+## [2026-12-07] add | 电动力学：电介质与电位移概念页
+
+- 新建 `概念/电介质与电位移`：电偶极矩与极化强度、束缚电荷 $\rho_b=-\nabla\cdot\mathbf P$（一维 $dP/dx$ 的方位解释；界面另算 $\sigma_b$；推的时候用 $\Delta x$+取极限，不把 $\mathrm dx$ 当厚度）、$\nabla\cdot\mathbf D=\rho_{\text{自由}}$ 与「自由电荷可控」的动机、$\mathbf D$ 定不出本身这一层、线性各向同性 $\mathbf P=\varepsilon_0\chi_e\mathbf E$ 与 $\varepsilon_r=1+\chi_e$、平行板 $C=\varepsilon_rC_0$（限定 $Q$ 固定）、界面法向 $D_{1n}-D_{2n}=\sigma_{\text{自由}}$ 与「跳变不是导数」。
+- 同步 `概念/学习路径` 与 `共享/辅导进度.md`（下一站：界面切向条件，之后静磁场）。
