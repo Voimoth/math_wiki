@@ -796,3 +796,8 @@
 
 - 新建 `概念/界面反射与折射`：为什么界面解恰好是一列反射加一列折射（$\omega$、$\mathbf k_\parallel$ 守恒来自边界条件对任意 $x,y,t$ 成立与指数函数线性无关；每侧 $z$ 方向的二阶方程两个根，入射给定一个、辐射条件挑走另一个；连续介质下法向条件自动满足）；s/p 各 2 未知 2 方程与行列式 $q/\mu+q'/\mu'$、$q/\varepsilon+q'/\varepsilon'$ 非零；齐次自检：两侧 $\varepsilon,\mu>0$ 时无表面模，异号才有；全反射的倏逝波；破哪条假设会多出什么。
 - 同步 `概念/学习路径`、`_索引` 与 `共享/辅导进度`（下一问：由 TE 的两条边条件解出 $r$）。
+
+## [2026-12-18] add | 电动力学：折射率概念页
+
+- 新建 `概念/折射率`：无源均匀各向同性介质里取 $\mathbf E=\mathbf E_0e^{i(\mathbf k\cdot\mathbf x-\omega t)}$、用 $\partial_t\to-i\omega$、$\nabla\to i\mathbf k$ 逐条代入四条 Maxwell 方程：横波性、$\mathbf B_0=\mathbf k\times\mathbf E_0/\omega$、$k^2=\varepsilon\mu\omega^2$、$v=1/\sqrt{\varepsilon\mu}$、$n=\sqrt{\varepsilon_r\mu_r}$（非磁 $n=\sqrt{\varepsilon_r}$）；相位匹配给 $\theta_r=\theta_i$ 与 $n_1\sin\theta_i=n_2\sin\theta_t$；四条易错点（$k$ 与 $\omega/c$ 混用、相速、Fresnel 不是相位匹配给的、复数 $n$）。
+- 同步 `概念/学习路径`、`_索引` 与 `共享/辅导进度`（他嫌概念太杂，改为纯代入计算示范）。
